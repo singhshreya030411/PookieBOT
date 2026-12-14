@@ -1,13 +1,13 @@
 {
   "name": "AFK Bot",
   "bot-account": {
-    "username": "DarkZyroxBot1.0",
+    "username": "PookieBOT",
     "password": "",
     "type": "offline"
   },
   "server": {
-    "ip": "DarkZyroxBot1.0",
-    "port": 27778,
+    "ip": "Rose-WVLu.aternos.me",
+    "port": 52986,
     "version": "1.20.1",
     "try-creative": false
   },
@@ -19,8 +19,8 @@
   },
   "utils": {
     "auto-auth": {
-      "enabled": true,
-      "password": "DarkZyroxback"
+      "enabled":false,
+      "password": "singharyan1122"
     },
     "anti-afk": {
       "enabled": true,
